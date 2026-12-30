@@ -1,0 +1,105 @@
+:root {
+  /* ===== TOKENS EXACTOS EXTRAÍDOS DE FIGMA (Propuesta posicionamiento BO) ===== */
+  --font-ui: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-heading: 'Poppins', 'Segoe UI', sans-serif;
+
+  /* Superficies y fondos */
+  --bo-topbar-bg: #333333;
+  --bo-page-bg: #f5f8ff;
+  --bo-surface: #ffffff;
+  --bo-panel-bg: #eff2f9;
+  --bo-pill-idle: #f0f2f5;
+  --bo-chip-bg: #d9e2f0;
+
+  /* Bordes exactos */
+  --bo-card-border: #d7d7d7;
+  --bo-divider-header: #c2c2c2;
+  --bo-divider-sub: #aaaaaa;
+  --bo-panel-border: #d1d6e2;
+  --bo-row-divider: #cad5e4;
+  --bo-item-border: #d5dde4;
+  --bo-banner-border: #bfbfbf;
+  --bo-input-border: #eaeaea;
+  --bo-search-border: #e4e7f0;
+
+  /* Textos exactos */
+  --bo-text: #212529;
+  --bo-text-body: #3c4247;
+  --bo-text-label: #434343;
+  --bo-text-muted: #747a89;
+  --bo-text-sub: #60656b;
+
+  /* Colores de marca UniversalSoft exactos */
+  --bo-pink: #ff0090;
+  --bo-pink-cta: #fa017c;
+  --bo-pink-accent: #f4028c;
+  --bo-pink-hover: #e0007e;
+  --bo-pink-soft: #ffdef1;
+  --bo-pink-soft-hover: #ffcce9;
+  --bo-pink-search: #ffd4eb;
+  --bo-pink-ghost: rgba(255, 0, 144, 0.05);
+
+  --bo-blue: #0d6efd;
+  --bo-blue-hover: #0b5ed7;
+
+  /* 4 Estados exactos (Figma node 654:2998 + 541:7071) */
+  --st-configurado-bg: rgba(0, 192, 6, 0.15);
+  --st-configurado-fg: #009200;
+  --st-vencido-bg: rgba(227, 169, 11, 0.15);
+  --st-vencido-fg: #e3a90b;
+  --st-inactivo-bg: rgba(232, 48, 51, 0.15);
+  --st-inactivo-fg: #e83033;
+  --st-pendiente-bg: rgba(143, 149, 163, 0.15);
+  --st-pendiente-fg: #79808f;
+
+  --bo-danger: #ea1717;
+  --bo-danger-border: #f8a0a8;
+  --bo-danger-soft: #fff5f5;
+  --bo-success: #00ae00;
+
+  /* Universal Race Palette (extraída del front en vivo de universalrace.net) */
+  --font-ur: 'Montserrat', 'Segoe UI', sans-serif;
+  --ur-bg: #10011d;
+  --ur-bg-deep: #090112;
+  --ur-header: #000000;
+  --ur-footer: #04022e;
+  --ur-card: #1a0826;
+  --ur-purple: #531c6b;
+  --ur-purple-btn: #7922a3;
+  --ur-magenta: #c41e7f;
+  --ur-magenta-bright: #e02893;
+  --ur-gold: #f5c20a;
+  --ur-filter-blue: #2980b9;
+
+  --shadow-toast: 0 0 4px rgba(0, 0, 0, 0.22);
+  --shadow-modal: 0 0 18px rgba(0, 0, 0, 0.22);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-ui);
+  background: var(--bo-page-bg);
+  color: var(--bo-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
